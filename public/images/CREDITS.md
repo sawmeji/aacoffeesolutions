@@ -61,10 +61,4 @@ The Unsplash imagery below does not depict AA Coffee Machine Solution staff or p
 
 ## Community gallery
 
-These reference photographs do not imply sponsorship or any relationship with AA Coffee Machine Solution. The files were resized and are cropped for display.
-
-All three photos are from “Latte Art World Championship @ Coffee Fest Seattle 2013” by GoToVan, via Wikimedia Commons, licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
-
-- `coffee-fest-pour.webp`: https://commons.wikimedia.org/wiki/File:Latte_Art_World_Championship_@_Coffee_Fest_Seattle_2013_(10141188306).jpg
-- `coffee-fest-latte-art.webp`: https://commons.wikimedia.org/wiki/File:Latte_Art_World_Championship_@_Coffee_Fest_Seattle_2013_(10141082814).jpg
-- `coffee-fest-show-floor.webp`: https://commons.wikimedia.org/wiki/File:Latte_Art_World_Championship_@_Coffee_Fest_Seattle_2013_(10141097863).jpg
+The six community event photos were supplied for this gallery. Their inclusion does not imply sponsorship.

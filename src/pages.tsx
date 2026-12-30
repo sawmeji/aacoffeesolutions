@@ -387,7 +387,7 @@ function CommunityGallery() {
             </div>
           ))}
         </div>
-        <span className="event-gallery-badge">Reference photos · No sponsorship implied</span>
+        <span className="event-gallery-badge">Community event photos · No sponsorship implied</span>
       </div>
       <div className="event-gallery-footer">
         <div className="event-gallery-caption">
@@ -396,12 +396,6 @@ function CommunityGallery() {
               {String(index + 1).padStart(2, "0")} / {String(count).padStart(2, "0")}
             </span>
             <strong>{photo.title}</strong>
-          </p>
-          <p className="event-gallery-credit">
-            <External href={photo.source}>Photo by {photo.credit}</External>
-            {" · "}
-            <External href={photo.licenseUrl}>{photo.license}</External>
-            {" · Cropped for display"}
           </p>
         </div>
         <div className="event-gallery-controls">

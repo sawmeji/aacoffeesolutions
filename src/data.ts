@@ -2,7 +2,7 @@ export const channels = {
   Facebook: "https://www.facebook.com/share/195jtHhNia/?mibextid=wwXIfr",
   Viber: "viber://chat?number=%2B66809381031",
   TikTok: "https://www.tiktok.com/@aungthetmin",
-  LINE: "https://line.me/R/ti/p/@aungthet1992",
+  LINE: "https://line.me/ti/p/b7gb_q5kgT",
   WhatsApp: "https://wa.me/66990724347",
 };
 export const whatsapp = (message?: string) =>
@@ -20,51 +20,64 @@ export const photos = {
   home: "/images/home.jpg",
   cafe: "/images/cafe.jpg",
 };
-const coffeeFestCredit = {
-  credit: "GoToVan",
-  license: "CC BY 2.0",
-  licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
-};
 export const communityPhotos = [
   {
-    image: "/images/coffee-fest-pour.webp",
-    title: "Latte art round · Coffee Fest Seattle, 2013",
-    alt: "A barista concentrating on a latte art pour at the competition counter",
-    source:
-      "https://commons.wikimedia.org/wiki/File:Latte_Art_World_Championship_@_Coffee_Fest_Seattle_2013_(10141188306).jpg",
-    ...coffeeFestCredit,
+    image: "/images/events/coffee-tasting-experience.jpeg",
+    title: "Coffee tasting experience",
+    alt: "A group gathers for a coffee tasting experience.",
   },
   {
-    image: "/images/coffee-fest-latte-art.webp",
-    title: "The finished pours · Coffee Fest Seattle, 2013",
-    alt: "Two finished cups of latte art on a competition tray",
-    source:
-      "https://commons.wikimedia.org/wiki/File:Latte_Art_World_Championship_@_Coffee_Fest_Seattle_2013_(10141082814).jpg",
-    ...coffeeFestCredit,
+    image: "/images/events/coffee-community-gathering.jpeg",
+    title: "Coffee community gathering",
+    alt: "Coffee enthusiasts pose together at a community gathering.",
   },
   {
-    image: "/images/coffee-fest-show-floor.webp",
-    title: "The show floor · Coffee Fest Seattle, 2013",
-    alt: "Visitors walking among exhibitor booths at the coffee trade show",
-    source:
-      "https://commons.wikimedia.org/wiki/File:Latte_Art_World_Championship_@_Coffee_Fest_Seattle_2013_(10141097863).jpg",
-    ...coffeeFestCredit,
+    image: "/images/events/barista-community.jpeg",
+    title: "Barista community",
+    alt: "Baristas and coffee enthusiasts pose together at an event.",
+  },
+  {
+    image: "/images/events/coffee-event-group.jpeg",
+    title: "Coffee event meetup",
+    alt: "A group of coffee event attendees gathers for a photo.",
+  },
+  {
+    image: "/images/events/coffee-workshop-gathering.jpeg",
+    title: "Coffee workshop gathering",
+    alt: "Workshop attendees gather inside a coffee shop.",
+  },
+  {
+    image: "/images/events/espresso-demonstration.jpeg",
+    title: "Espresso demonstration",
+    alt: "A coffee equipment demonstration takes place at an espresso machine.",
   },
 ];
 
 export const clientLogos = [
-  { name: "မြန်မာ မိတ်ရင်း စားသောက်ဆိုင်", logo: "/images/clients/myanmar-mit-yin.webp" },
+  {
+    name: "မြန်မာ မိတ်ရင်း စားသောက်ဆိုင်",
+    logo: "/images/clients/myanmar-mit-yin.webp",
+  },
   { name: "Cafe Farmhouse", logo: "/images/clients/cafe-farmhouse.webp" },
-  { name: "Autumn Oo Coffee & Drink", logo: "/images/clients/autumn-oo.webp" },
+  { name: "Aung Bo Cake", logo: "/images/clients/aung-bo-cake.webp" },
   { name: "Dandelion Cafe", logo: "/images/clients/dandelion-cafe.webp" },
-  { name: "Swimming Rabbit Coffee House", logo: "/images/clients/swimming-rabbit.webp" },
+  {
+    name: "Swimming Rabbit Coffee House",
+    logo: "/images/clients/swimming-rabbit.webp",
+  },
   { name: "Cafe Bloom", logo: "/images/clients/cafe-bloom.webp" },
   { name: "Artisan", logo: "/images/clients/artisan.webp" },
   { name: "Donuts King", logo: "/images/clients/donuts-king.webp" },
   { name: "Oh My Coffee", logo: "/images/clients/oh-my-coffee.webp" },
-  { name: "AGC Development Center", logo: "/images/clients/agc-development-center.webp" },
-  { name: "What’s Sweet Bakery", logo: "/images/clients/whats-sweet-bakery.webp" },
-  { name: "Aung Bo Cake", logo: "/images/clients/aung-bo-cake.webp" },
+  {
+    name: "AGC Development Center",
+    logo: "/images/clients/agc-development-center.webp",
+  },
+  {
+    name: "What’s Sweet Bakery",
+    logo: "/images/clients/whats-sweet-bakery.webp",
+  },
+  { name: "Autumn Oo Coffee & Drink", logo: "/images/clients/autumn-oo.webp" },
   { name: "Daily Dose Coffee", logo: "/images/clients/daily-dose-coffee.jpeg" },
   { name: "Drink Then Plan", logo: "/images/clients/drink-then-plan.jpeg" },
 ];
@@ -121,7 +134,10 @@ export const products: Product[] = [
     model: "Appia Life",
     category: "new",
     image: "/images/products/appia-angle.webp",
-    gallery: ["/images/products/appia-angle.webp", "/images/products/appia-side.webp"],
+    gallery: [
+      "/images/products/appia-angle.webp",
+      "/images/products/appia-side.webp",
+    ],
     specs: "2 groups · Volumetric · Commercial",
     type: "Commercial",
     budget: 2,
@@ -134,7 +150,10 @@ export const products: Product[] = [
     model: "Linea PB AV",
     category: "new",
     image: "/images/products/linea-pb-front.webp",
-    gallery: ["/images/products/linea-pb-front.webp", "/images/products/linea-pb-angle.webp"],
+    gallery: [
+      "/images/products/linea-pb-front.webp",
+      "/images/products/linea-pb-angle.webp",
+    ],
     specs: "2 groups shown · Dual boiler · Volumetric dosing",
     type: "Commercial",
     budget: 3,
@@ -147,7 +166,10 @@ export const products: Product[] = [
     model: "Linea Mini R",
     category: "new",
     image: "/images/products/linea-mini-front.webp",
-    gallery: ["/images/products/linea-mini-front.webp", "/images/products/linea-mini-angle.webp"],
+    gallery: [
+      "/images/products/linea-mini-front.webp",
+      "/images/products/linea-mini-angle.webp",
+    ],
     specs: "1 group · Dual boiler · Home",
     type: "Home",
     budget: 2,
@@ -194,7 +216,10 @@ export const products: Product[] = [
     model: "MC Ultima",
     category: "new",
     image: "/images/products/conti-ultima.webp",
-    gallery: ["/images/products/conti-ultima.webp", "/images/products/conti-ultima-detail.webp"],
+    gallery: [
+      "/images/products/conti-ultima.webp",
+      "/images/products/conti-ultima-detail.webp",
+    ],
     specs: "2 groups shown · Multi-boiler · Commercial",
     type: "Commercial",
     budget: 3,
@@ -223,7 +248,10 @@ export const products: Product[] = [
     model: "NGC",
     category: "new",
     image: "/images/products/conti-ngc.webp",
-    gallery: ["/images/products/conti-ngc.webp", "/images/products/conti-ngc-white.webp"],
+    gallery: [
+      "/images/products/conti-ngc.webp",
+      "/images/products/conti-ngc-white.webp",
+    ],
     specs: "2 groups shown · Volumetric · Guided cleaning",
     type: "Commercial",
     budget: 2,
@@ -236,7 +264,10 @@ export const products: Product[] = [
     model: "X-One",
     category: "new",
     image: "/images/products/conti-x-one.webp",
-    gallery: ["/images/products/conti-x-one.webp", "/images/products/conti-x-one-detail.webp"],
+    gallery: [
+      "/images/products/conti-x-one.webp",
+      "/images/products/conti-x-one-detail.webp",
+    ],
     specs: "2 groups shown · PID temperature control · Pre-infusion",
     type: "Commercial",
     budget: 2,
@@ -320,7 +351,10 @@ export const products: Product[] = [
     model: "Undici A2",
     category: "new",
     image: "/images/products/undici-angle.webp",
-    gallery: ["/images/products/undici-angle.webp", "/images/products/undici-back.webp"],
+    gallery: [
+      "/images/products/undici-angle.webp",
+      "/images/products/undici-back.webp",
+    ],
     specs: "2 groups · Automatic volumetric dosing · Commercial",
     type: "Commercial",
     budget: 2,
@@ -349,7 +383,10 @@ export const products: Product[] = [
     model: "Otto",
     category: "new",
     image: "/images/products/bezzera-otto.webp",
-    gallery: ["/images/products/bezzera-otto.webp", "/images/products/bezzera-otto-back.webp"],
+    gallery: [
+      "/images/products/bezzera-otto.webp",
+      "/images/products/bezzera-otto-back.webp",
+    ],
     specs: "2 groups · Electrically heated groups · DE version shown",
     type: "Commercial",
     budget: 2,
@@ -391,7 +428,10 @@ export const products: Product[] = [
     model: "S70",
     category: "grinders",
     image: "/images/products/typhoon-s70.webp",
-    gallery: ["/images/products/typhoon-s70.webp", "/images/products/typhoon-s70-detail.webp"],
+    gallery: [
+      "/images/products/typhoon-s70.webp",
+      "/images/products/typhoon-s70-detail.webp",
+    ],
     specs: "Timed dosing · Two dose presets · Portafilter holder",
     type: "Grinder",
     budget: 1,
@@ -404,7 +444,10 @@ export const products: Product[] = [
     model: "A80",
     category: "grinders",
     image: "/images/products/typhoon-a80.webp",
-    gallery: ["/images/products/typhoon-a80.webp", "/images/products/typhoon-a80-black.webp"],
+    gallery: [
+      "/images/products/typhoon-a80.webp",
+      "/images/products/typhoon-a80-black.webp",
+    ],
     specs: "64 mm burrs · Timed dosing · Portafilter holder",
     type: "Grinder",
     budget: 1,
@@ -449,7 +492,10 @@ export const products: Product[] = [
     model: "Alba",
     category: "grinders",
     image: "/images/products/anfim-alba.webp",
-    gallery: ["/images/products/anfim-alba.webp", "/images/products/anfim-alba-detail.webp"],
+    gallery: [
+      "/images/products/anfim-alba.webp",
+      "/images/products/anfim-alba-detail.webp",
+    ],
     specs: "80 mm burrs · Stepless adjustment · Touchscreen",
     type: "Grinder",
     budget: 2,
