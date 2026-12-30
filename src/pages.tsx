@@ -118,6 +118,9 @@ export function Home() {
             <br />
             <b>SIMONELLI</b>
           </span>
+          <span className="brand-word casadio">
+            CASADIO<span>ESPRESSO MACHINES</span>
+          </span>
           <span className="brand-word font-serif text-[clamp(15px,2vw,23px)] font-semibold">
             BEZZERA<span>ESPRESSO MACHINES</span>
           </span>

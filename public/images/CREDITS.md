@@ -39,6 +39,7 @@ Product images show the named models, not individual stock units. Colors, config
 - `products/mythos-my75.webp`: Victoria Arduino, Mythos MY75 — https://victoriaarduino.com/en/products-machines/mythos/
 - `products/bezzera-moda-pid{,-back}.webp`: Bezzera, Moda PID Display — https://www.bezzera.it/en/machines/moda-pid-display
 - `products/bezzera-otto{,-back}.webp`: Bezzera, Otto DE — https://www.bezzera.it/en/machines/otto
+- `products/bezzera-otto-{white-compact-1.jpg,red-compact-1.png,black-front.avif,stainless-1.jpg}`: Bezzera Otto color photos supplied by AA Coffee Machine Solution.
 - `products/gemilai-g3200f.webp`: Gemilai G3200F, model listing on Alibaba — https://www.alibaba.com/product-detail/Gemilai-G3200F-Commercial-Espresso-Coffee-Machine_1600263161844.html
 - `products/mazzer-super-jolly-v-up.webp`: La Marzocco Home, Mazzer Super Jolly V Up Electronic — https://home.lamarzoccousa.com/product/mazzer-super-jolly-v-up/
 - `products/mazzer-super-jolly-v-up-back.webp`: Mazzer, Super Jolly V Up — https://www.mazzer.com/wp-content/uploads/2021/10/SJ-V-Up-grigio-scuro-back.jpg

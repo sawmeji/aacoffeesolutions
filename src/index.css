@@ -364,6 +364,12 @@
 .simonelli b {
   font-size: 16px;
 }
+.casadio {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
 .victoria {
   font-family: Georgia, serif;
   font-size: 17px;
