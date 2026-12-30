@@ -14,6 +14,7 @@ Product images show the named models, not individual stock units. Colors, config
 
 - `products/linea-{front,angle,back}.webp`: La Marzocco, Linea Classic S AV — https://www.lamarzocco.com/it/en/commercial-products/espresso-machines/linea-classic-s/
 - `products/appia-{angle,side}.webp`: Nuova Simonelli, Appia Life — https://nuovasimonelli.com/en/products/appia-life/
+- `products/appia-life-{white,black}-*`, `products/appia-life-compact-{white,black}-*`, and `products/appia-life-xt-{white,black}-*`: Appia Life color photos supplied by AA Coffee Machine Solution.
 - `products/appia-life-{compact,xt}.webp`: Nuova Simonelli, Appia Life Compact and Appia Life XT — https://nuovasimonelli.com/en/machine/appia-life-2/
 - `products/conti-ultima*.webp`: Conti, MC Ultima — https://www.conti-espresso.com/our-products/mc-ultima/
 - `products/conti-monte-carlo*.webp`: Conti, Monte Carlo — https://www.conti-espresso.com/our-products/monte-carlo/

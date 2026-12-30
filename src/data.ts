@@ -105,6 +105,7 @@ export type Product = {
   category: string;
   image: string;
   gallery: string[];
+  colorOptions?: string[];
   specs: string;
   type: string;
   budget: number;
@@ -133,16 +134,23 @@ export const products: Product[] = [
     brand: "Nuova Simonelli",
     model: "Appia Life",
     category: "new",
-    image: "/images/products/appia-angle.webp",
+    image: "/images/products/appia-life-white-1.jpg",
     gallery: [
+      "/images/products/appia-life-white-1.jpg",
+      "/images/products/appia-life-white-2.jpg",
+      "/images/products/appia-life-white-3.png",
       "/images/products/appia-angle.webp",
       "/images/products/appia-side.webp",
+      "/images/products/appia-life-black-1.jpg",
+      "/images/products/appia-life-black-2.webp",
+      "/images/products/appia-life-black-3.jpeg",
     ],
+    colorOptions: ["White", "Red", "Black"],
     specs: "2 groups · Volumetric · Commercial",
     type: "Commercial",
     budget: 2,
     description:
-      "The two-group volumetric Appia Life lets baristas program shot volumes for repeatable café service. Confirm the finish and group height with our team.",
+      "The two-group volumetric Appia Life lets baristas program shot volumes for repeatable café service. Confirm your preferred finish and group height with our team.",
   },
   {
     id: "linea-pb",
@@ -324,8 +332,13 @@ export const products: Product[] = [
     brand: "Nuova Simonelli",
     model: "Appia Life Compact",
     category: "new",
-    image: "/images/products/appia-life-compact.webp",
-    gallery: ["/images/products/appia-life-compact.webp"],
+    image: "/images/products/appia-life-compact-white-1.png",
+    gallery: [
+      "/images/products/appia-life-compact-white-1.png",
+      "/images/products/appia-life-compact.webp",
+      "/images/products/appia-life-compact-black-1.avif",
+    ],
+    colorOptions: ["White", "Red", "Black"],
     specs: "2 groups · Compact footprint · Commercial",
     type: "Commercial",
     budget: 2,
@@ -337,8 +350,13 @@ export const products: Product[] = [
     brand: "Nuova Simonelli",
     model: "Appia Life XT",
     category: "new",
-    image: "/images/products/appia-life-xt.webp",
-    gallery: ["/images/products/appia-life-xt.webp"],
+    image: "/images/products/appia-life-xt-white-1.jpg",
+    gallery: [
+      "/images/products/appia-life-xt-white-1.jpg",
+      "/images/products/appia-life-xt.webp",
+      "/images/products/appia-life-xt-black-1.jpeg",
+    ],
+    colorOptions: ["White", "Red", "Black"],
     specs: "2 groups shown · Volumetric · TFT display",
     type: "Commercial",
     budget: 2,

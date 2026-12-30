@@ -697,6 +697,12 @@ export function ProductDetail() {
             <h1>{p.model}</h1>
             <p className="detail-spec">{p.specs}</p>
             <p>{p.description}</p>
+            {p.colorOptions && (
+              <p>
+                <strong>Available colors:</strong> {p.colorOptions.join(", ")}. Confirm your
+                preferred finish with our team.
+              </p>
+            )}
             <div className="detail-price">
               <h3>Price on request</h3>
               <span>
