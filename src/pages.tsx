@@ -438,14 +438,14 @@ export function BusinessSection() {
               text: "Made for your daily rhythm.",
               image: photos.cafe,
               icon: Coffee,
-              to: "/wholesale?business=Café",
+              to: "/products?type=Commercial",
             },
             {
               title: "Hotels & Commercial",
               text: "Consistency, at every scale.",
               image: photos.hero,
               icon: Building2,
-              to: "/wholesale?business=Commercial",
+              to: "/products?type=Commercial",
             },
           ].map(({ title, text, image, icon: Icon, to }) => (
             <Link key={title} className="business-card" to={to}>
@@ -1215,22 +1215,28 @@ export function Contact() {
               <Mail size={20} />
               <span>
                 <small>EMAIL</small>
-                <span className="editable-placeholder">Email address to be added</span>
+                <a href="mailto:aacoffeemachinesolutions@gmail.com">
+                  aacoffeemachinesolutions@gmail.com
+                </a>
               </span>
             </div>
             <div>
               <MapPin size={20} />
               <span>
                 <small>VISIT US</small>
-                <span className="editable-placeholder">Business address to be added</span>
+                <span>Bangkok, Thailand</span>
               </span>
             </div>
           </div>
           <div className="map-placeholder">
-            <MapPin size={29} strokeWidth={1.3} />
-            <strong>Find your way to better coffee.</strong>
-            <span>Map will be available when the business address is confirmed.</span>
-            <span className="placeholder-label">LOCATION PLACEHOLDER</span>
+            <iframe
+              title="Map of Bangkok, Thailand"
+              src="https://www.google.com/maps?q=Bangkok%2C%20Thailand&output=embed"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+            <p>Bangkok, Thailand · Contact our team for the exact business address and directions.</p>
           </div>
         </div>
         <ContactForm />

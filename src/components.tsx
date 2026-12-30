@@ -94,7 +94,7 @@ export function SectionTitle({
 export function Logo() {
   return (
     <Link to="/" className="logo" aria-label="AA Coffee Machine Solution home">
-      <img src="/images/aa-logo.png" alt="" width={2000} height={2000} />
+      <img src="/images/aa-logo.png" alt="" width={768} height={768} />
     </Link>
   );
 }
