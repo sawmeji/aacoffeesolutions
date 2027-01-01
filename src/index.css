@@ -380,11 +380,10 @@
   font-size: 24px;
   letter-spacing: 1.4px;
 }
-.eureka {
-  font-size: 28px;
-  font-style: italic;
+.typhoon {
+  font-size: 20px;
   font-weight: 700;
-  letter-spacing: -2px;
+  letter-spacing: 1.5px;
 }
 .intro-section {
   display: grid;
@@ -790,18 +789,6 @@
 .event-gallery-slide img {
   aspect-ratio: 16 / 10;
   height: auto;
-}
-.event-gallery-badge {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  padding: 5px 8px;
-  background: #20241e;
-  color: #f3eee3;
-  border-radius: 2px;
-  font-size: 10px;
-  line-height: 1.3;
-  pointer-events: none;
 }
 .event-gallery-footer {
   display: flex;
@@ -1813,9 +1800,6 @@ footer {
   .rocket {
     font-size: 20px;
   }
-  .eureka {
-    font-size: 25px;
-  }
   .intro-section {
     gap: 70px;
   }
@@ -2349,9 +2333,6 @@ footer {
   }
   .rocket {
     font-size: 20px;
-  }
-  .eureka {
-    font-size: 23px;
   }
   .intro-section {
     grid-template-columns: 1fr;

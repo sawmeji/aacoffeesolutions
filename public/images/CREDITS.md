@@ -27,17 +27,20 @@ Product images show the named models, not individual stock units. Colors, config
 - `products/specialita-*.webp`: Eureka, Mignon Specialità — https://www.eureka.co.it/en/products/eureka+1920/mignon+grinders/silent+range/20.aspx
 - `products/rocket-*.webp`: Rocket Espresso, Appartamento 2.0; model photography from Seattle Coffee Gear — https://www.seattlecoffeegear.com/products/rocket-espresso-appartamento-espresso-machine
 - `products/linea-pb-*.webp`: La Marzocco, Linea PB AV — https://www.lamarzocco.com/it/en/commercial-products/espresso-machines/linea-pb/
+- `products/linea-pb-av-supplied.jpg`: Linea PB AV photo supplied by AA Coffee Machine Solution.
 - `products/appia-viva-*.webp`: Nuova Simonelli, Appia Viva — https://nuovasimonelli.com/en/machine/appia-viva/
 - `products/linea-micra-*.webp`: La Marzocco, Linea Micra — https://www.lamarzocco.com/it/en/home-products/espresso-machines/linea-micra/
 - `products/aurelia-wave-*.webp`: Nuova Simonelli, Aurelia Wave — https://nuovasimonelli.com/en/machine/aurelia-wave/
 - `products/kb90-*.webp`: La Marzocco, KB90 — https://www.lamarzocco.com/it/en/commercial-products/espresso-machines/kb90/
 - `products/eagle-one-*.webp`: Victoria Arduino, Eagle One — https://victoriaarduino.com/en/products-machines/eagle-one/
 - `products/linea-mini-*.webp`: La Marzocco, Linea Mini R — https://www.lamarzocco.com/it/en/home-products/espresso-machines/linea-mini-r/
+- `products/linea-mini-r-supplied.png`: Linea Mini R photo supplied by AA Coffee Machine Solution.
 - `products/gs3-{av,mp}-*.webp`: La Marzocco, GS 3 AV and GS 3 MP (separate model galleries) — https://www.lamarzocco.com/it/en/home-products/espresso-machines/gs3/
 - `products/gb5-s-*.webp`: La Marzocco, GB5 S — https://www.lamarzocco.com/it/en/commercial-products/espresso-machines/gb5-s/
 - `products/maverick-*.webp`: Victoria Arduino, Black Eagle Maverick — https://victoriaarduino.com/en/products-machines/black-eagle-maverick/
 - `products/mythos-my75.webp`: Victoria Arduino, Mythos MY75 — https://victoriaarduino.com/en/products-machines/mythos/
 - `products/bezzera-moda-pid{,-back}.webp`: Bezzera, Moda PID Display — https://www.bezzera.it/en/machines/moda-pid-display
+- `products/bezzera-digita-*`: Bezzera Digita photos supplied by AA Coffee Machine Solution.
 - `products/bezzera-otto{,-back}.webp`: Bezzera, Otto DE — https://www.bezzera.it/en/machines/otto
 - `products/bezzera-otto-{white-compact-1.jpg,red-compact-1.png,black-front.avif,stainless-1.jpg}`: Bezzera Otto color photos supplied by AA Coffee Machine Solution.
 - `products/gemilai-g3200f.webp`: Gemilai G3200F, model listing on Alibaba — https://www.alibaba.com/product-detail/Gemilai-G3200F-Commercial-Espresso-Coffee-Machine_1600263161844.html
@@ -63,4 +66,4 @@ The Unsplash imagery below does not depict AA Coffee Machine Solution staff or p
 
 ## Community gallery
 
-The six community event photos were supplied for this gallery. Their inclusion does not imply sponsorship.
+The six community event photos were supplied for this gallery. All featured events were sponsored by AA Coffee Machine Solution.

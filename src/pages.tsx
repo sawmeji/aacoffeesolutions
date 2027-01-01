@@ -127,8 +127,8 @@ export function Home() {
           <span className="brand-word text-[clamp(16px,2.2vw,25px)] font-bold tracking-[0.09em]">
             CONTI<span>COMMERCIAL ESPRESSO</span>
           </span>
-          <span className="brand-word eureka">
-            eureka<span>FIRENZE 1920</span>
+          <span className="brand-word typhoon">
+            TYPHOON<span>COFFEE GRINDERS</span>
           </span>
         </div>
       </section>
@@ -390,7 +390,6 @@ function CommunityGallery() {
             </div>
           ))}
         </div>
-        <span className="event-gallery-badge">Community event photos · No sponsorship implied</span>
       </div>
       <div className="event-gallery-footer">
         <div className="event-gallery-caption">

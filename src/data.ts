@@ -23,32 +23,32 @@ export const photos = {
 export const communityPhotos = [
   {
     image: "/images/events/coffee-tasting-experience.jpeg",
-    title: "Coffee tasting experience",
+    title: "Coffee Testing Experience Event",
     alt: "A group gathers for a coffee tasting experience.",
   },
   {
     image: "/images/events/coffee-community-gathering.jpeg",
-    title: "Coffee community gathering",
+    title: "PHMA Latte Art Tournament 2025",
     alt: "Coffee enthusiasts pose together at a community gathering.",
   },
   {
     image: "/images/events/barista-community.jpeg",
-    title: "Barista community",
+    title: "PHMA “Wing Of The Night” Latte Art Battle 2026",
     alt: "Baristas and coffee enthusiasts pose together at an event.",
   },
   {
     image: "/images/events/coffee-event-group.jpeg",
-    title: "Coffee event meetup",
+    title: "Steam & Art Night Latte Art Battle 2026",
     alt: "A group of coffee event attendees gathers for a photo.",
   },
   {
     image: "/images/events/coffee-workshop-gathering.jpeg",
-    title: "Coffee workshop gathering",
+    title: "Steam & Art Night Latte Art Battle 2026",
     alt: "Workshop attendees gather inside a coffee shop.",
   },
   {
     image: "/images/events/espresso-demonstration.jpeg",
-    title: "Espresso demonstration",
+    title: "Steam & Art Night Latte Art Battle 2026",
     alt: "A coffee equipment demonstration takes place at an espresso machine.",
   },
 ];
@@ -161,6 +161,7 @@ export const products: Product[] = [
     gallery: [
       "/images/products/linea-pb-front.webp",
       "/images/products/linea-pb-angle.webp",
+      "/images/products/linea-pb-av-supplied.jpg",
     ],
     specs: "2 groups shown · Dual boiler · Volumetric dosing",
     type: "Commercial",
@@ -177,6 +178,7 @@ export const products: Product[] = [
     gallery: [
       "/images/products/linea-mini-front.webp",
       "/images/products/linea-mini-angle.webp",
+      "/images/products/linea-mini-r-supplied.png",
     ],
     specs: "1 group · Dual boiler · Home",
     type: "Home",
@@ -394,6 +396,24 @@ export const products: Product[] = [
     budget: 2,
     description:
       "The Moda PID Display lets baristas set each brew group’s temperature independently and program pre-infusion and shot volumes. The photos show the two-group stainless steel version.",
+  },
+  {
+    id: "bezzera-digita",
+    brand: "Bezzera",
+    model: "Digita",
+    category: "new",
+    image: "/images/products/bezzera-digita-stainless.jpg",
+    gallery: [
+      "/images/products/bezzera-digita-stainless.jpg",
+      "/images/products/bezzera-digita-red.jpg",
+      "/images/products/bezzera-digita-rear.jpeg",
+    ],
+    colorOptions: ["Stainless Steel", "Red"],
+    specs: "2 groups · Digital display · Commercial",
+    type: "Commercial",
+    budget: 2,
+    description:
+      "A two-group commercial espresso machine with a digital display, shown in stainless steel and red finishes. Confirm the dosing configuration, electrical requirements, and availability with our team.",
   },
   {
     id: "bezzera-otto",
