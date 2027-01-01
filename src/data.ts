@@ -276,7 +276,8 @@ export const products: Product[] = [
     image: "/images/products/conti-x-one.webp",
     gallery: [
       "/images/products/conti-x-one.webp",
-      "/images/products/conti-x-one-detail.webp",
+      "/images/products/conti-x-one-black.webp",
+      "/images/products/conti-x-one-red.webp",
     ],
     specs: "2 groups shown · PID temperature control · Pre-infusion",
     type: "Commercial",
@@ -292,13 +293,18 @@ export const products: Product[] = [
     image: "/images/products/conti-x-one-tci.webp",
     gallery: [
       "/images/products/conti-x-one-tci.webp",
-      "/images/products/conti-x-one-tci-detail.webp",
+      "/images/products/conti-x-one-tci-black.avif",
+      "/images/products/conti-x-one-tci-red-front.webp",
+      "/images/products/conti-x-one-tci-red-rear.png",
+      "/images/products/conti-x-one-tci-white-front.png",
+      "/images/products/conti-x-one-tci-white-rear.png",
     ],
+    colorOptions: ["White", "Black", "Red"],
     specs: "2 groups shown · Flow control · Adjustable hot water",
     type: "Commercial",
     budget: 2,
     description:
-      "TCI stands for Temperature Control Improvement. This X-One variant combines PID heating with group-temperature adjustments and an adjustable hot-water temperature.",
+      "TCI stands for Temperature Control Improvement. This X-One variant combines PID heating with group-temperature adjustments and an adjustable hot-water temperature. Available in white, black, and red; confirm your preferred color with our team.",
   },
   {
     id: "conti-cc100-1-group",
@@ -306,12 +312,20 @@ export const products: Product[] = [
     model: "CC100 1 Group",
     category: "new",
     image: "/images/products/conti-cc100-1group.webp",
-    gallery: ["/images/products/conti-cc100-1group.webp"],
+    gallery: [
+      "/images/products/conti-cc100-1group.webp",
+      "/images/products/conti-cc100-1group-white-front.avif",
+      "/images/products/conti-cc100-1group-white-side.webp",
+      "/images/products/conti-cc100-1group-black.avif",
+      "/images/products/conti-cc100-1group-red-front.avif",
+      "/images/products/conti-cc100-1group-red-side.png",
+    ],
+    colorOptions: ["White", "Black", "Red"],
     specs: "1 group · PID temperature control · Pre-infusion",
     type: "Commercial",
     budget: 1,
     description:
-      "The single-group CC100 is the narrower option for a small commercial counter. The reference photo shows the Tall Cup version; ask about cup clearance and installation requirements.",
+      "The single-group CC100 is the narrower option for a small commercial counter and is available in white, black, and red. The reference photos include the Tall Cup version; confirm cup clearance, color, and installation requirements with our team.",
   },
   {
     id: "conti-cc100-2-group",
@@ -322,12 +336,14 @@ export const products: Product[] = [
     gallery: [
       "/images/products/conti-cc100-2group.webp",
       "/images/products/conti-cc100-2group-black.webp",
+      "/images/products/conti-cc100-2group-red.webp",
     ],
+    colorOptions: ["Black", "White", "Red"],
     specs: "2 groups · Standard-width · PID temperature control",
     type: "Commercial",
     budget: 2,
     description:
-      "The standard-width two-group CC100 lets baristas brew on both groups and is distinct from the narrower two-group Compact. Confirm cup clearance and electrical requirements.",
+      "The standard-width two-group CC100 lets baristas brew on both groups and is distinct from the narrower two-group Compact. Available in black, white, and red; confirm cup clearance, preferred color, and electrical requirements.",
   },
   {
     id: "appia-life-compact",
@@ -390,12 +406,19 @@ export const products: Product[] = [
     gallery: [
       "/images/products/bezzera-moda-pid.webp",
       "/images/products/bezzera-moda-pid-back.webp",
+      "/images/products/bezzera-moda-pid-steel-back.png",
+      "/images/products/bezzera-moda-pid-white-front.jpg",
+      "/images/products/bezzera-moda-pid-white-back.png",
+      "/images/products/bezzera-moda-pid-black-front.avif",
+      "/images/products/bezzera-moda-pid-green-front.jpg",
+      "/images/products/bezzera-moda-pid-green-back.png",
     ],
+    colorOptions: ["Stainless Steel", "White", "Black", "Green"],
     specs: "2 groups shown · PID temperature control · Volumetric dosing",
     type: "Commercial",
     budget: 2,
     description:
-      "The Moda PID Display lets baristas set each brew group’s temperature independently and program pre-infusion and shot volumes. The photos show the two-group stainless steel version.",
+      "The Moda PID Display lets baristas set each brew group’s temperature independently and program pre-infusion and shot volumes. It is shown in stainless steel, white, black, and green finishes; confirm your preferred color with our team.",
   },
   {
     id: "bezzera-digita",
@@ -440,12 +463,16 @@ export const products: Product[] = [
     model: "G3200F",
     category: "new",
     image: "/images/products/gemilai-g3200f.webp",
-    gallery: ["/images/products/gemilai-g3200f.webp"],
+    gallery: [
+      "/images/products/gemilai-g3200f.webp",
+      "/images/products/gemilai-g3200f-white.png",
+    ],
+    colorOptions: ["Black", "White"],
     specs: "1 group · Semi-automatic · Steam wand",
     type: "Commercial",
     budget: 1,
     description:
-      "A single-group espresso machine with a steam wand for milk drinks. Confirm the electrical and water connection requirements when requesting a quote.",
+      "A single-group espresso machine with a steam wand for milk drinks, available in black and white. Confirm your preferred color and the electrical and water connection requirements when requesting a quote.",
   },
   {
     id: "mazzer-super-jolly-v-up",
@@ -456,12 +483,15 @@ export const products: Product[] = [
     gallery: [
       "/images/products/mazzer-super-jolly-v-up.webp",
       "/images/products/mazzer-super-jolly-v-up-back.webp",
+      "/images/products/mazzer-super-jolly-v-up-white-front.avif",
+      "/images/products/mazzer-super-jolly-v-up-white-rear.avif",
     ],
+    colorOptions: ["Black", "White"],
     specs: "64 mm flat burrs · Stepless adjustment · Programmable dosing",
     type: "Grinder",
     budget: 2,
     description:
-      "The electronic Super Jolly V Up combines stepless grind adjustment with programmable doses and a portafilter holder for hands-free grinding.",
+      "The electronic Super Jolly V Up combines stepless grind adjustment with programmable doses and a portafilter holder for hands-free grinding. It is available in black and white; confirm your preferred color with our team.",
   },
   {
     id: "typhoon-s70",

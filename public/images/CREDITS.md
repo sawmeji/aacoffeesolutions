@@ -20,9 +20,13 @@ Product images show the named models, not individual stock units. Colors, config
 - `products/conti-monte-carlo*.webp`: Conti, Monte Carlo — https://www.conti-espresso.com/our-products/monte-carlo/
 - `products/conti-ngc*.webp`: Conti, NG-C — https://conti-espresso.co.uk/our-products/ngc/
 - `products/conti-x-one{,-detail}.webp`: Conti, X-One — https://www.conti-espresso.com/our-products/x-one/
+- `products/conti-x-one-{black,red}.webp`: Conti X-One color photos supplied by AA Coffee Machine Solution.
 - `products/conti-x-one-tci*.webp`: Conti, X-One TCI — https://www.conti-espresso.com/our-products/x-one-tci/
+- `products/conti-x-one-tci-{black,red-front,red-rear,white-front,white-rear}.*`: Conti X-One TCI color photos supplied by AA Coffee Machine Solution.
 - `products/conti-cc100-1group.webp`: Two2Brew, Conti CC100 1 Group Tall Cup — https://www.two2brew.com/products/conti-cc100
-- `products/conti-cc100-2group*.webp`: Conti, CC100 2 Group — https://www.conti-espresso.com/our-products/cc100/
+- `products/conti-cc100-1group-{black,white-front,white-side,red-front,red-side}.*`: Conti CC100 1 Group color photos supplied by AA Coffee Machine Solution.
+- `products/conti-cc100-2group{,-black}.webp`: Conti, CC100 2 Group — https://www.conti-espresso.com/our-products/cc100/
+- `products/conti-cc100-2group-red.webp`: Conti CC100 2 Group red photo supplied by AA Coffee Machine Solution.
 - `products/undici-{angle,back}.webp`: Espresso Soci, Casadio Undici two-group reference views — https://espressosoci.com/casadio-undici-a2/
 - `products/specialita-*.webp`: Eureka, Mignon Specialità — https://www.eureka.co.it/en/products/eureka+1920/mignon+grinders/silent+range/20.aspx
 - `products/rocket-*.webp`: Rocket Espresso, Appartamento 2.0; model photography from Seattle Coffee Gear — https://www.seattlecoffeegear.com/products/rocket-espresso-appartamento-espresso-machine
@@ -40,12 +44,15 @@ Product images show the named models, not individual stock units. Colors, config
 - `products/maverick-*.webp`: Victoria Arduino, Black Eagle Maverick — https://victoriaarduino.com/en/products-machines/black-eagle-maverick/
 - `products/mythos-my75.webp`: Victoria Arduino, Mythos MY75 — https://victoriaarduino.com/en/products-machines/mythos/
 - `products/bezzera-moda-pid{,-back}.webp`: Bezzera, Moda PID Display — https://www.bezzera.it/en/machines/moda-pid-display
+- `products/bezzera-moda-pid-{steel-back,white-front,white-back,black-front,green-front,green-back}.*`: Bezzera Moda PID color photos supplied by AA Coffee Machine Solution.
 - `products/bezzera-digita-*`: Bezzera Digita photos supplied by AA Coffee Machine Solution.
 - `products/bezzera-otto{,-back}.webp`: Bezzera, Otto DE — https://www.bezzera.it/en/machines/otto
 - `products/bezzera-otto-{white-compact-1.jpg,red-compact-1.png,black-front.avif,stainless-1.jpg}`: Bezzera Otto color photos supplied by AA Coffee Machine Solution.
 - `products/gemilai-g3200f.webp`: Gemilai G3200F, model listing on Alibaba — https://www.alibaba.com/product-detail/Gemilai-G3200F-Commercial-Espresso-Coffee-Machine_1600263161844.html
+- `products/gemilai-g3200f-white.png`: G3200F white photo supplied by AA Coffee Machine Solution.
 - `products/mazzer-super-jolly-v-up.webp`: La Marzocco Home, Mazzer Super Jolly V Up Electronic — https://home.lamarzoccousa.com/product/mazzer-super-jolly-v-up/
 - `products/mazzer-super-jolly-v-up-back.webp`: Mazzer, Super Jolly V Up — https://www.mazzer.com/wp-content/uploads/2021/10/SJ-V-Up-grigio-scuro-back.jpg
+- `products/mazzer-super-jolly-v-up-white-{front,rear}.avif`: White Super Jolly V Up photos supplied by AA Coffee Machine Solution.
 - `products/typhoon-s70{,-detail}.webp`: Typhoon S70, supplier listing on LINE Shopping — https://shop.line.me/@079jvrsr/product/1001700032
 - `products/typhoon-a80{,-black}.webp`: CBTH Shop, Typhoon A80 — https://www.cbthshop.com/product/329/
 - `products/mahlkonig-e80w-gbs{,-front}.webp`: Mahlkönig, E80W Grind-by-Sync — https://www.mahlkoenig.com/products/e80w-grind-by-sync
